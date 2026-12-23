@@ -1,20 +1,18 @@
-import fs from 'node:fs';
-import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
 import { encodeInput, modelKey, validateRanges, SIZES } from '../ml/spec.mjs';
 import { SIZE_CHARTS } from './seedData.mjs';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const MODEL_PATH = path.join(__dirname, '..', 'ml', 'model.json');
+const require = createRequire(import.meta.url);
 
 let cached = null;
 
 export function loadModel() {
   if (cached) return cached;
-  if (!fs.existsSync(MODEL_PATH)) {
+  try {
+    cached = require('../ml/model.json');
+  } catch {
     throw new Error('Model file not found. Run: npm run train');
   }
-  cached = JSON.parse(fs.readFileSync(MODEL_PATH, 'utf8'));
   return cached;
 }
 
