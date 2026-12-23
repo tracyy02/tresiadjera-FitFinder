@@ -12,14 +12,12 @@ import {
 } from './seedData.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const IS_VERCEL = Boolean(process.env.VERCEL);
 const DATA_DIR = path.join(__dirname, '..', 'data');
-const IS_SERVERLESS = Boolean(process.env.VERCEL || process.env.AWS_LAMBDA_FUNCTION_NAME);
-const defaultDbPath = IS_SERVERLESS ? path.join('/tmp', 'fitfinder.db') : path.join(DATA_DIR, 'fitfinder.db');
+if (!IS_VERCEL && !fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
 
-export const DB_PATH = process.env.FITFINDER_DB || defaultDbPath;
-if (!fs.existsSync(path.dirname(DB_PATH))) {
-  fs.mkdirSync(path.dirname(DB_PATH), { recursive: true });
-}
+export const DB_PATH =
+  process.env.FITFINDER_DB || (IS_VERCEL ? '/tmp/fitfinder.db' : path.join(DATA_DIR, 'fitfinder.db'));
 export const db = new DatabaseSync(DB_PATH);
 db.exec('PRAGMA foreign_keys = ON;');
 
