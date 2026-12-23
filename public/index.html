@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitFinder | Temukan Ukuran &amp; Warna Pakaian yang Tepat</title>
+  <meta name="description" content="FitFinder membantu menemukan perkiraan ukuran pakaian dan rekomendasi warna berdasarkan karakteristik tubuh dan preferensi kamu.">
+  <meta name="theme-color" content="#e60012">
+  <meta property="og:title" content="FitFinder | Temukan Ukuran & Warna Pakaian yang Tepat">
+  <meta property="og:description" content="Perkiraan ukuran pakaian dan rekomendasi warna sesuai karakteristik tubuh dan preferensi kamu.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="/images/categories/sweater.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main>
+    <section class="hero home-hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="landing.eyebrow">SIZE &amp; COLOR ASSISTANT</span>
+          <h1 data-i18n="landing.heroTitleHtml" data-i18n-html>Temukan ukuran <span class="nowrap">&amp;&nbsp;warna</span> <em>yang tepat untukmu.</em></h1>
+          <p class="hero-lead" data-i18n="landing.heroLead">FitFinder menganalisis data tubuh dan preferensi kamu untuk memberikan perkiraan ukuran pakaian serta palet warna yang sesuai, cepat, mudah, dan personal.</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="/recommend" id="hero-cta-primary">
+              <span data-i18n="landing.ctaPrimary">Mulai Cari Size-Ku</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-outline btn-lg" href="/chat">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2.2-2.9A8 8 0 1 1 21 12Z"/></svg>
+              <span data-i18n="landing.ctaSecondary">Tanya Chatbot</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-visual hero-collage" aria-hidden="true">
+          <div class="collage-grid">
+            <div class="collage-tile collage-brand">
+              <div class="hero-visual-top">
+                <span data-i18n="landing.visualTop">FITFINDER / SIZE ENGINE</span>
+                <span>01</span>
+              </div>
+              <div>
+                <h2 data-i18n="landing.visualBig">YOUR FIT,<br>FOUND.</h2>
+                <div class="size-strip">
+                  <span>XS</span><span>S</span><span class="selected">M</span><span>L</span><span>XL</span><span>XXL</span>
+                </div>
+              </div>
+            </div>
+            <div class="collage-tile collage-people"><img src="/images/hero/hero-people.jpg" alt="" width="1000" height="750"></div>
+            <div class="collage-tile collage-products"><img src="/images/hero/hero-products.jpg" alt="" width="1200" height="797"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="landing.featuresEyebrow">Fitur unggulan</span>
+          <h2 data-i18n="landing.featuresTitle">Semua yang kamu butuhkan untuk belanja lebih percaya diri.</h2>
+          <p data-i18n="landing.featuresSub">Dibangun dengan pendekatan yang jelas: data kamu, model yang terlatih, dan saran yang transparan.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 15 6-6 6 6-6 6-6-6Z"/><path d="M14.5 10.5 21 17l-4 4-3.5-3.5"/><path d="m7 11 1.5 1.5"/><path d="m10 8 1.5 1.5"/></svg></span>
+            <h3 data-i18n="landing.feature1Title">Prediksi Ukuran</h3>
+            <p data-i18n="landing.feature1Desc">Model Random Forest terlatih memprediksi ukuran utama, skor keyakinan, dan ukuran alternatif per kategori pakaian.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.5a2 2 0 0 0 0-4H13a2 2 0 0 1 0-4h3.5A4.5 4.5 0 0 0 21 8.5C21 5.5 16.9 3 12 3Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7.5" r="1"/><circle cx="15" cy="7.5" r="1"/><circle cx="17.5" cy="11" r="1"/></svg></span>
+            <h3 data-i18n="landing.feature2Title">Rekomendasi Warna</h3>
+            <p data-i18n="landing.feature2Desc">Palet warna berbasis aturan disesuaikan dengan warna kulit, undertone, dan preferensi gaya kamu.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2.2-2.9A8 8 0 1 1 21 12Z"/><path d="M8.5 11h.01"/><path d="M12 11h.01"/><path d="M15.5 11h.01"/></svg></span>
+            <h3 data-i18n="landing.feature3Title">Chatbot FAQ</h3>
+            <p data-i18n="landing.feature3Desc">Tanyakan cara mengukur, arti fit, atau tabel ukuran. Jawaban diambil dari basis pengetahuan FitFinder.</p>
+          </article>
+          <article class="feature-card">
+            <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3.5 2"/></svg></span>
+            <h3 data-i18n="landing.feature4Title">Riwayat &amp; Umpan Balik</h3>
+            <p data-i18n="landing.feature4Desc">Simpan setiap hasil rekomendasi, beri penilaian, dan kelola data kamu kapan saja.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="landing.stepsEyebrow">Cara kerja</span>
+          <h2 data-i18n="landing.stepsTitle">Empat langkah sederhana.</h2>
+          <p data-i18n="landing.stepsSub">Tidak perlu paham istilah teknis. Ikuti alurnya dan dapatkan rekomendasi dalam hitungan detik.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-item">
+            <span class="step-no">01</span>
+            <h3 data-i18n="landing.step1Title">Buat akun &amp; masuk</h3>
+            <p data-i18n="landing.step1Desc">Daftar gratis untuk menyimpan profil tubuh, preferensi warna, dan riwayat rekomendasi kamu.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-no">02</span>
+            <h3 data-i18n="landing.step2Title">Pilih metode input</h3>
+            <p data-i18n="landing.step2Desc">Isi pengukuran manual jika kamu mengetahuinya, atau gunakan kuesioner singkat.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-no">03</span>
+            <h3 data-i18n="landing.step3Title">Pilih kategori pakaian</h3>
+            <p data-i18n="landing.step3Desc">Atasan, celana, sweater, atau jaket. Masing-masing memiliki model dan tabel ukuran sendiri.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-no">04</span>
+            <h3 data-i18n="landing.step4Title">Lihat hasil &amp; beri umpan balik</h3>
+            <p data-i18n="landing.step4Desc">Dapatkan ukuran utama, alternatif, skor keyakinan, dan palet warna. Simpan serta beri penilaian.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="landing.catsEyebrow">Kategori pakaian</span>
+          <h2 data-i18n="landing.catsTitle">Ukuran spesifik untuk setiap kategori.</h2>
+          <p data-i18n="landing.catsSub">Ukuran M pada atasan tidak selalu sama dengan ukuran M pada celana. Berikut ringkasan tabel ukuran yang kami gunakan.</p>
+        </div>
+        <div class="cat-grid" id="landing-categories"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band">
+          <div>
+            <h2 data-i18n="landing.ctaTitle">Siap menemukan ukuranmu?</h2>
+            <p data-i18n="landing.ctaSub">Mulai gratis. Hasil rekomendasi tersimpan di riwayat akun kamu.</p>
+          </div>
+          <a class="btn btn-primary btn-lg" href="/recommend" id="landing-cta-bottom">
+            <span data-i18n="landing.ctaBtn">Mulai Cari Size-Ku</span>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="table-modal-root"></div>
+  <div id="site-footer"></div>
+  <script type="module" src="/js/landing.js"></script>
+</body>
+</html>

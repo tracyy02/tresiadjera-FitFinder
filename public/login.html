@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masuk | FitFinder</title>
+  <meta name="theme-color" content="#e60012">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main>
+    <div class="auth-wrap">
+      <div class="auth-card">
+        <a class="brand" href="/" style="margin-bottom:24px"><span class="brand-mark">F</span><span class="brand-name">Fit<span>Finder</span></span></a>
+        <h1 data-i18n="auth.loginTitle">Masuk ke akun</h1>
+        <p class="sub" data-i18n="auth.loginSub">Lanjutkan untuk melihat rekomendasi dan riwayat kamu.</p>
+        <form id="login-form" novalidate>
+          <div class="field">
+            <label class="label" for="email" data-i18n="auth.email">Email</label>
+            <input class="input" id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label class="label" for="password" data-i18n="auth.password">Password</label>
+            <input class="input" id="password" name="password" type="password" autocomplete="current-password" required>
+          </div>
+          <div id="form-error" class="alert alert-error hidden" role="alert" style="margin-bottom:14px"></div>
+          <button class="btn btn-primary btn-block btn-lg" type="submit" id="submit-btn" data-i18n="auth.loginBtn">Masuk</button>
+        </form>
+        <div class="stack" style="gap:8px;margin-top:16px">
+          <div class="alert alert-info" style="align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+            <span data-i18n="auth.demoHint">Akun demo pelanggan: demo@fitfinder.id / Demo12345!</span>
+            <button type="button" class="btn btn-outline btn-sm" data-fill-email="demo@fitfinder.id" data-fill-password="Demo12345!" data-i18n="auth.fillDemo">Isi formulir</button>
+          </div>
+          <div class="alert alert-info" style="align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+            <span data-i18n="auth.demoAdminHint">Akun demo admin: admin@fitfinder.id / Admin12345!</span>
+            <button type="button" class="btn btn-outline btn-sm" data-fill-email="admin@fitfinder.id" data-fill-password="Admin12345!" data-i18n="auth.fillDemo">Isi formulir</button>
+          </div>
+        </div>
+        <p class="auth-foot"><span data-i18n="auth.noAccount">Belum punya akun?</span> <a href="/register" data-i18n="auth.toRegister">Daftar sekarang</a></p>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module" src="/js/auth.js"></script>
+</body>
+</html>

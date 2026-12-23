@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chatbot | FitFinder</title>
+  <meta name="theme-color" content="#e60012">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+  <main>
+    <div class="container page-head">
+      <span class="eyebrow" data-i18n="nav.chat">Chatbot</span>
+      <h1 data-i18n="chat.title">Chatbot FitFinder</h1>
+      <p data-i18n="chat.sub">Tanyakan seputar ukuran, cara mengukur tubuh, fit pakaian, warna, dan penggunaan FitFinder.</p>
+    </div>
+    <div class="container page-body">
+      <div class="chat-shell">
+        <div class="card chat-card">
+          <div class="chat-head">
+            <div>
+              <h2><span class="brand-mark" style="width:26px;height:26px;font-size:14px">F</span> <span data-i18n="chat.title">Chatbot FitFinder</span></h2>
+              <p data-i18n="chat.sub">Tanyakan seputar ukuran, cara mengukur tubuh, fit pakaian, warna, dan penggunaan FitFinder.</p>
+            </div>
+            <button class="btn btn-ghost btn-sm" type="button" id="clear-chat">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 13h10l1-13"/></svg>
+              <span data-i18n="chat.clear">Bersihkan Percakapan</span>
+            </button>
+          </div>
+          <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+          <form class="chat-input-row" id="chat-form">
+            <input class="input" id="chat-input" autocomplete="off" maxlength="1000" placeholder="Tulis pertanyaan kamu…" data-i18n-placeholder="chat.placeholder" aria-label="Question">
+            <button class="btn btn-primary" type="submit" id="chat-send">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4L22 2Z"/><path d="M22 2 11 13"/></svg>
+              <span data-i18n="chat.send">Kirim</span>
+            </button>
+          </form>
+        </div>
+        <aside class="stack">
+          <div class="card card-pad">
+            <h3 class="card-title" data-i18n="chat.suggestTitle">Contoh pertanyaan</h3>
+            <div class="suggestions" id="suggestions"></div>
+          </div>
+          <div class="card card-pad">
+            <h3 class="card-title" data-i18n="chat.noteTitle">Tentang chatbot ini</h3>
+            <ul style="padding-left:18px;margin:10px 0 0;color:var(--ink-soft);font-size:13.5px;display:flex;flex-direction:column;gap:8px">
+              <li data-i18n="chat.note1">Jawaban diambil dari basis pengetahuan FitFinder (FAQ, panduan pengukuran, definisi fit, dan tabel ukuran).</li>
+              <li data-i18n="chat.note2">Chatbot tidak mengarang ukuran produk yang tidak tersedia dan akan menyatakan keterbatasan jika informasi tidak ditemukan.</li>
+              <li data-i18n="chat.note3">Jawaban chatbot bukan hasil prediksi model ukuran. Gunakan fitur Cari Ukuran untuk rekomendasi ukuran.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+  <div id="site-footer"></div>
+  <script type="module" src="/js/chat.js"></script>
+</body>
+</html>
